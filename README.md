@@ -5,16 +5,16 @@ I used Tableau to analyze an Adidas sales dataset covering 2019–2021. My focus
 The 4 key areas of focus:
 
 • Sales and Operating Profit by Product:
-- Compares total sales and operating profit across Adidas product categories.
+  - Compares total sales and operating profit across Adidas product categories.
 
 • Sales and Operating Profit by Retailer:
-- Compares sales and operating profit across retailers which includes operating profit margins.
+  - Compares sales and operating profit across retailers which includes operating profit margins.
 
 • Total Sales by State:
-- I applied a color-coded geographic map to show how sales are distributed across states.
+  - I applied a color-coded geographic map to show how sales are distributed across states.
 
 • Sales and Operating Profit Over Time:
-- Compares monthly sales and operating profit from December 2019 through December 2021 using a dual-axis chart.
+  - Compares monthly sales and operating profit from December 2019 through December 2021 using a dual-axis chart.
 
 Tools Used:
 
